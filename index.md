@@ -7,7 +7,7 @@ Dokumen ini adalah *README* untuk setup lingkungan Flutter menggunakan **VS Code
 Untuk saat ini, kita tentukan ruang lingkup mobile programming sebagai berikut:
 - Fokus pada **Flutter** (cross-platform framework dari Google)
 - Target platform: **Android** (karena setup iOS di Windows/Linux lebih rumit)
-- IDE: **VS Code** (ringan, mudah setup, banyak extensions)
+- IDE: **VS Code** (ringan, mudah setup, banyak extensions). Jika ada yang lebih nyaman pakai IDE/Editor/Environment lain seperti Antigravity, Windsurf, Cursor, Android Studio, IntelliJ, dll, silakan sesuaikan dengan dokumentasi resmi Flutter.
 
 ---
 
