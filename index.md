@@ -4,15 +4,23 @@ Dokumen ini adalah *README* untuk setup lingkungan Flutter menggunakan **VS Code
 
 ---
 
+Untuk saat ini, kita tentukan ruang lingkup mobile programming sebagai berikut:
+- Fokus pada **Flutter** (cross-platform framework dari Google)
+- Target platform: **Android** (karena setup iOS di Windows/Linux lebih rumit)
+- IDE: **VS Code** (ringan, mudah setup, banyak extensions)
+
+---
+
 ## 0) Cheklist Setup Awal
 
-- [ ] Install **Flutter SDK**
-- [ ] Pastikan `flutter` ada di PATH
-- [ ] Jalankan `flutter doctor` sampai semua yang wajib ✅
-- [ ] Install **VS Code extensions** (Flutter + Dart)
-- [ ] Pilih target run:
-  - [ ] **Android Emulator** (via Android Studio) **atau**
-  - [ ] **HP Android** (USB Debugging)
+- Install VS Code
+- Install **VS Code extensions** (Flutter + Dart)
+- Install **Flutter SDK**
+  - Pastikan `flutter` ada di PATH
+  - Jalankan `flutter doctor` tanpa error
+- Pilih target run:
+  - **Android Emulator**: Install Android Studio + AVD
+  - **HP Android**: Aktifkan Developer Options + USB Debugging + driver USB (Windows) + kabel data
 
 ---
 
@@ -29,15 +37,15 @@ Dokumen ini adalah *README* untuk setup lingkungan Flutter menggunakan **VS Code
 - **Bracket Pair Colorizer 2** *(opsional; VSCode modern sudah punya bracket coloring bawaan)*
 - **Prettier** *(opsional; untuk project yang juga punya JS/TS/JSON formatting—Flutter/Dart pakai formatter bawaan Dart)*
 
-### Untuk debugging/log
+### Kalau mau untuk debugging/log
 - **Log File Highlighter** *(opsional)*
 - **REST Client** *(opsional; test API langsung dari VSCode)*
 
-> Catatan: Untuk formatting Dart/Flutter, VSCode + Dart extension sudah menyediakan formatter standar. Biasanya tidak perlu plugin formatter lain.
+> Catatan: Untuk formatting Dart/Flutter, VSCode + Dart extension sudah menyediakan formatter standar. Biasanya tidak perlu plugin formatter lain. Jadi, setup minimal cukup install Flutter + Dart extension saja. Bagian "Sangat disarankan" dan "Debugging/log" bisa dipilih sesuai kebutuhan dan preferensi masing-masing.
 
 ---
 
-## 2) Opsi Menjalankan Aplikasi (Emulator vs HP)
+## 2) Opsi Menjalankan Aplikasi
 
 ### Opsi A — Android Emulator (via Android Studio)
 **Kapan cocok:** laptop cukup kuat (RAM 8GB+ ideal), ingin testing konsisten.
@@ -208,18 +216,3 @@ Di terminal `flutter run`:
   adb devices
   ```
 
----
-
-## 8) Kesimpulan (Checklist Setup)
-
-Pastikan command berikut dapat dijalankan tanpa error:
-```bash
-flutter doctor
-```
-- Flutter ✅
-- Dart ✅
-- VS Code ✅
-- Android toolchain ✅
-- Device terdeteksi oleh `flutter devices` ✅
-
----
